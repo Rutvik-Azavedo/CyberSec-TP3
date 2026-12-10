@@ -3,9 +3,10 @@
 ## Attaque 1: BD fuitée et mots de passe
 
 1. Utiliser System Informer pour trouver ou se trouve le database de le consoleApp.
-![alt text](image.png)
-2. Étape 2 + capture d'écran
-3. etc.
+![found db](image-1.png)
+2. Utiliser sqlite browser pour trouver le mot de passe et leur nas 
+![oof](image-2.png)
+3. utiliser crack station pour craquer les mot de passes.
 
 ### Correctif implanté
 
