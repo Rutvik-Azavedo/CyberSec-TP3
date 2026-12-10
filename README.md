@@ -2,7 +2,8 @@
 
 ## Attaque 1: BD fuitée et mots de passe
 
-1. Étape 1 + capture d'écran
+1. Utiliser System Informer pour trouver ou se trouve le database de le consoleApp.
+![alt text](image.png)
 2. Étape 2 + capture d'écran
 3. etc.
 
