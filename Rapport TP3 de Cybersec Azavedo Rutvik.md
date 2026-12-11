@@ -3,15 +3,15 @@
 ## Attaque 1: BD fuitée et mots de passe
 
 1. Utiliser System Informer pour trouver ou se trouve le database de le consoleApp.
-![found db](image-1.png)
+![found db](image-1-2.png)
 2. Utiliser sqlite browser pour trouver le mot de passe et leur nas 
-![oof](image-2.png)
+![oof](image-2-2.png)
 3. utiliser crack station pour craquer les mot de passes.
-![cracking it](image-3.png)
+![cracking it](image-3-2.png)
 
 ### Correctif implanté
 
-Description du correctif et lien vers le(s) commit(s).
+Description du correctif et lien vers le(s) commit(s). - [8b8b89c4e0b345fe79084fa575e5cccf909110f2](https://github.com/Rutvik-Azavedo/CyberSec-TP3/commit/6000ffff98fe630cdde9422157aedf9fbfa30a6a)
 
 Note: J'ai change les versions de visual studio parce que le visual studio 2022 ne fonctionnait pas, et j'ai downloade Bcrypt avant de changer les versions, alor je n'ai pas le screenshot ou j'ai installe le Bcrypt avec Nu get dans tools.
 
